@@ -1,0 +1,80 @@
+/* header */
+.navegador {
+  height: 100px;
+  background-color: #d3d3d3;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.inicio {
+  margin-right: 300px;
+}
+
+#btnSesion {
+  background-color: #1e90ff;
+  color: white;
+  height: 40px;
+  padding: 0px 20px 0px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  border: 2px solid black;
+}
+
+.buscar {
+  color: grey;
+  background-color: white;
+  border: 1px solid grey;
+  width: 900px;
+  height: 30px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 2px;
+}
+
+/* Body */
+#grilla {
+  display: grid;
+  grid-template-columns: 60% auto;
+  grid-template-rows: 120px 120px 120px 120px;
+  grid-template-areas: "gato definicion" "gato ." "perro ." "perro .";
+  gap: 10px;
+}
+
+.gato {
+  grid-area: gato;
+}
+
+.perro {
+  grid-area: perro;
+}
+
+.definicion {
+  grid-area: definicion;
+}
+
+.borde {
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.btnMg {
+  background-color: #ffffcc;
+  width: 100px;
+  border-radius: 5px;
+  margin-top: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  height: 25px;
+}
+
+#btnDefinicion {
+  background-color: #008000;
+  color: white;
+  width: 200px;
+  height: 30px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
