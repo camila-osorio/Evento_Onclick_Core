@@ -3,10 +3,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const btnSesion = document.getElementById("btnSesion");
 
   btnSesion.addEventListener("click", function () {
-    if (btnSesion.textContent === "Iniciar sesión") {
-      btnSesion.textContent = "Cerrar sesión";
+    if (btnSesion.innerText === "Iniciar sesión") {
+      btnSesion.innerText = "Cerrar sesión";
     } else {
-      btnSesion.textContent = "Iniciar sesión";
+      btnSesion.innerText = "Iniciar sesión";
     }
   });
 });
